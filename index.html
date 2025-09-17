@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lý Thuyết Trọng Tâm: Viêm Cột Sống Dính Khớp (Ankylosing Spondylitis)</title>
+    <!-- Tailwind CSS for modern styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts for better typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Custom styles to complement Tailwind */
+        body {
+            font-family: 'Inter', sans-serif;
+            /* background-color is now removed from body to let watermark show through */
+            position: relative; /* For z-index stacking context */
+        }
+
+        /* Watermark Style */
+        body::after {
+            content: "";
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="450" height="300"><text x="50%" y="50%" dy=".3em" text-anchor="middle" style="font-size:50px;font-family:\'Inter\', sans-serif;fill:rgba(203,213,225,0.5);transform:rotate(-35deg);user-select:none;">TEAMDRCAT</text></svg>');
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            z-index: 0; /* Places the watermark behind the content */
+            pointer-events: none;
+        }
+
+        .container {
+            max-width: 1280px;
+            position: relative; /* Ensures container and its content are above the watermark */
+            z-index: 1;
+        }
+        h1, h2 {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Custom table styling for better readability */
+        th {
+            background-color: #0f766e; /* Tailwind's teal-700 */
+        }
+        tbody tr:nth-child(even) {
+            background-color: #f1f5f9; /* Tailwind's slate-100 */
+        }
+        td:first-child {
+            font-weight: 600; /* semibold */
+            color: #1e293b; /* Tailwind's slate-800 */
+            width: 28%;
+        }
+        strong, .highlight {
+            color: #be123c; /* Tailwind's rose-700 */
+            font-weight: 600;
+        }
+        .pro-tip {
+            background-color: #ecfdf5; /* Tailwind's emerald-50 */
+            border-left: 4px solid #10b981; /* Tailwind's emerald-500 */
+            padding: 1rem;
+            margin-top: 1rem;
+            border-radius: 0.5rem;
+        }
+        .pro-tip p {
+            margin: 0;
+            color: #065f46; /* Tailwind's emerald-800 */
+        }
+    </style>
+</head>
+<body class="text-slate-800">
+
+    <div class="container mx-auto p-4 md:p-8">
+        
+        <!-- Header -->
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-5xl font-bold text-teal-800 tracking-tight">Lý Thuyết Trọng Tâm: Viêm Cột Sống Dính Khớp</h1>
+            
+        </header>
+
+        <!-- Main Content -->
+        <main class="bg-white p-6 md:p-10 rounded-2xl shadow-lg">
+
+            <!-- Section 1: Overview & Pathophysiology -->
+            <section id="overview">
+                <h2 class="text-3xl font-bold text-teal-700 border-b-2 border-teal-200 pb-3 mb-6">I. Tổng Quan & Cơ Chế Bệnh Sinh</h2>
+                <div class="my-4 p-4 bg-teal-50 border border-teal-200 rounded-lg">
+                     
+                    
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-base rounded-lg overflow-hidden">
+                        <thead class="text-white">
+                            <tr>
+                                <th class="p-4 text-left">Hạng Mục</th>
+                                <th class="p-4 text-left">Chi Tiết</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-200">
+                            <tr>
+                                <td class="p-4 align-top">Định Nghĩa & Phân Loại</td>
+                                <td class="p-4 align-top">Bệnh khớp viêm mạn tính, đặc trưng bởi tổn thương chính ở khớp cùng chậu và cột sống. <br> Thuộc nhóm <strong class="highlight">Bệnh lý cột sống huyết thanh âm tính</strong> (Seronegative Spondyloarthropathy).</td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 align-top">Dịch Tễ Học</td>
+                                <td class="p-4 align-top">
+                                    <ul class="list-disc pl-5 space-y-2">
+                                        <li><strong>Giới tính:</strong> Tỷ lệ Nam/Nữ ≈ 2-3/1.</li>
+                                        <li><strong>Tuổi khởi phát:</strong> Thường ở người trẻ, 80% khởi phát trước 30 tuổi, 90% dưới 40 tuổi.</li>
+                                        <li><strong>Tỷ lệ tại Việt Nam:</strong> Khoảng 0,28% ở miền Bắc Việt Nam (trên 16 tuổi).</li>
+                                    </ul>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 align-top">Yếu Tố Nguy Cơ & Di Truyền</td>
+                                <td class="p-4 align-top">
+                                    <ul class="list-disc pl-5 space-y-2">
+                                        <li><strong>HLA-B27:</strong> Liên quan rất chặt chẽ. Khoảng 90% bệnh nhân VCSDK có HLA-B27 dương tính. Nguy cơ mắc bệnh tương đối khi có kháng nguyên này là 90%.</li>
+                                        <li><strong>Tính chất gia đình:</strong> Rõ rệt.</li>
+                                        <li><strong>Yếu tố môi trường/khởi phát:</strong> Giả thuyết về nhiễm khuẩn (Chlamydia, Yersina, Salmonella...) trên cơ địa di truyền.</li>
+                                    </ul>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 align-top">Cơ Chế Bệnh Sinh</td>
+                                <td class="p-4 align-top">
+                                    <ul class="list-disc pl-5 space-y-2">
+                                        <li>Phản ứng viêm qua trung gian miễn dịch, có sự tham gia của các <strong>cytokine</strong> quan trọng như <strong>TNF-α</strong> và <strong>IL-17, IL-23</strong>.</li>
+                                        <li>Tổn thương cơ bản ban đầu là <strong>viêm điểm bám gân</strong> (Enthesitis) và dây chằng.</li>
+                                        <li>Giai đoạn sau là <strong>xơ hóa, calci hóa</strong> dây chằng, bao khớp, dẫn đến <strong>tạo xương mới</strong> (syndesmophytes), gây dính khớp và cột sống.</li>
+                                    </ul>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Section 2: Clinical Manifestations -->
+            <section id="clinical" class="mt-12">
+                <h2 class="text-3xl font-bold text-teal-700 border-b-2 border-teal-200 pb-3 mb-6">II. Biểu Hiện Lâm Sàng</h2>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-base rounded-lg overflow-hidden">
+                        <thead class="text-white">
+                            <tr>
+                                <th class="p-4 text-left">Loại Biểu Hiện</th>
+                                <th class="p-4 text-left">Triệu Chứng & Dấu Hiệu Chi Tiết</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-200">
+                            <tr>
+                                <td class="p-4 align-top">Tại Cột Sống (Thể Trục)</td>
+                                <td class="p-4 align-top">
+                                    <ul class="list-disc pl-5 space-y-2">
+                                        <li><strong class="highlight">Đau lưng kiểu viêm:</strong>
+                                            <ul class="list-circle pl-5 mt-1">
+                                                <li>Khởi phát âm thầm, < 40 tuổi.</li>
+                                                <li>Đau và cứng khớp về đêm và sáng sớm, kéo dài > 30 phút.</li>
+                                                <li><strong>Cải thiện khi vận động</strong>, không giảm khi nghỉ ngơi.</li>
+                                                <li>Đáp ứng tốt với NSAIDs trong 48 giờ.</li>
+                                            </ul>
+                                        </li>
+                                        <li><strong>Đau vùng mông:</strong> Đau lan tỏa, có thể luân phiên hai bên (do viêm khớp cùng chậu).</li>
+                                        <li><strong>Hạn chế vận động cột sống:</strong>
+                                            <ul class="list-circle pl-5 mt-1">
+                                                <li><strong>Thắt lưng:</strong> Giảm chỉ số Schober.</li>
+                                                <li><strong>Ngực:</strong> Giảm độ giãn lồng ngực (< 2,5 cm).</li>
+                                                <li><strong>Cổ:</strong> Tăng khoảng cách cằm-ức và chẩm-tường.</li>
+                                            </ul>
+                                        </li>
+                                        <li><strong>Biến dạng muộn:</strong> Mất đường cong sinh lý thắt lưng, gù cột sống ngực, ưỡn cột sống cổ ("dáng cây tre").</li>
+                                    </ul>
+                                </td>
+                            </tr>
+                             <tr>
+                                <td class="p-4 align-top">Tại Khớp Ngoại Vi</td>
+                                <td class="p-4 align-top">
+                                    <ul class="list-disc pl-5 space-y-2">
+                                        <li>Thường là <strong>viêm một vài khớp</strong> (oligoarthritis), <strong>không đối xứng</strong>, ưu thế ở <strong>chi dưới</strong>.</li>
+                                        <li>Các khớp thường gặp: Háng (tổn thương sớm, tiên lượng nặng), gối, cổ chân.</li>
+                                        <li>Biểu hiện sưng đau, ít nóng đỏ, có thể có tràn dịch.</li>
+                                        <li>Ở Việt Nam, triệu chứng tại khớp ngoại vi thường là biểu hiện khởi đầu.</li>
+                                    </ul>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 align-top">Viêm Điểm Bám Gân (Enthesitis)</td>
+                                <td class="p-4 align-top">
+                                    <ul class="list-disc pl-5 space-y-2">
+                                        <li>Rất thường gặp (khoảng 50% bệnh nhân).</li>
+                                        <li><strong>Vị trí điển hình:</strong> Viêm cân gan chân (đau gót chân), viêm gân Achilles.</li>
+                                        <li>Có thể gặp ở các điểm bám gân khác.</li>
+                                    </ul>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 align-top">Viêm Ngón (Dactylitis)</td>
+                                <td class="p-4 align-top">
+                                    <ul class="list-disc pl-5 space-y-2">
+                                        <li>Ngón tay hoặc ngón chân sưng nề toàn bộ như "khúc dồi".</li>
+                                        <li>Ít gặp hơn so với các biểu hiện khác.</li>
+                                    </ul>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 align-top">Biểu Hiện Ngoài Khớp (EAMs)</td>
+                                <td class="p-4 align-top">
+                                    <ul class="list-disc pl-5 space-y-2">
+                                        <li><strong>Mắt:</strong> <strong class="highlight">Viêm màng bồ đào trước cấp</strong> là phổ biến nhất (25-50%).</li>
+                                        <li><strong>Tiêu hóa:</strong> Bệnh viêm ruột (Crohn's, Viêm loét đại tràng) (5-10%).</li>
+                                        <li><strong>Da:</strong> Bệnh vẩy nến (10-20%).</li>
+                                        <li><strong>Tim mạch:</strong> Hở van động mạch chủ, rối loạn dẫn truyền (block nhĩ-thất).</li>
+                                        <li><strong>Phổi:</strong> Rối loạn thông khí hạn chế, xơ hóa thùy trên (hiếm gặp).</li>
+                                        <li><strong>Xương:</strong> Loãng xương (nguy cơ gãy xương cột sống cao).</li>
+                                    </ul>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Section 3: Diagnosis -->
+            <section id="diagnosis" class="mt-12">
+                <h2 class="text-3xl font-bold text-teal-700 border-b-2 border-teal-200 pb-3 mb-6">III. Chẩn Đoán</h2>
+                <div class="grid md:grid-cols-2 gap-8 my-4">
+                    <div class="p-4 bg-slate-50 border border-slate-200 rounded-lg">
+                        
+                        <p class="text-sm text-center text-slate-600 italic mt-2">Hình ảnh MRI (chuỗi xung STIR) cho thấy phù tủy xương (vùng sáng) tại khớp cùng chậu, dấu hiệu sớm của viêm.</p>
+                    </div>
+                    <div class="p-4 bg-slate-50 border border-slate-200 rounded-lg">
+                        
+                        <p class="text-sm text-center text-slate-600 italic mt-2">Hình ảnh X-quang "cột sống cây tre" (bamboo spine) kinh điển ở giai đoạn muộn.</p>
+                    </div>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-base rounded-lg overflow-hidden">
+                        <thead class="text-white">
+                            <tr>
+                                <th class="p-4 text-left">Hạng Mục</th>
+                                <th class="p-4 text-left">Phương Pháp & Kết Quả</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-200">
+                             <tr>
+                                <td class="p-4 align-top">Xét Nghiệm Máu</td>
+                                <td class="p-4 align-top">
+                                    <ul class="list-disc pl-5 space-y-2">
+                                        <li><strong>Các chỉ số viêm:</strong> Tốc độ máu lắng (ESR), CRP thường tăng trong đợt bệnh hoạt động.</li>
+                                        <li><strong>Yếu tố dạng thấp (RF) & Kháng thể kháng nhân (ANA):</strong> <strong class="highlight">Âm tính</strong>.</li>
+                                        <li><strong>HLA-B27:</strong> Dương tính ở ~90% bệnh nhân.</li>
+                                    </ul>
+                                </td>
+                            </tr>
+                             <tr>
+                                <td class="p-4 align-top">Chẩn Đoán Hình Ảnh</td>
+                                <td class="p-4 align-top">
+                                    <strong>X-quang quy ước:</strong>
+                                    <ul class="list-disc pl-5 space-y-2 mt-2">
+                                        <li><strong>Khớp cùng chậu:</strong>
+                                            <ul class="list-circle pl-5 mt-1">
+                                                <li>GĐ 2: Bờ khớp không đều, bào mòn ("hình ảnh tem thư").</li>
+                                                <li>GĐ 4: Dính khớp hoàn toàn.</li>
+                                            </ul>
+                                        </li>
+                                        <li><strong>Cột sống (giai đoạn muộn):</strong>
+                                            <ul class="list-circle pl-5 mt-1">
+                                                <li><strong>Cầu xương (Syndesmophytes)</strong> & <strong>"Cột sống cây tre" (Bamboo spine)</strong>.</li>
+                                            </ul>
+                                        </li>
+                                    </ul>
+                                    <strong class="block mt-4">Cộng hưởng từ (MRI):</strong>
+                                    <ul class="list-disc pl-5 space-y-2 mt-2">
+                                        <li><strong>Tiêu chuẩn vàng cho chẩn đoán sớm</strong>.</li>
+                                        <li>Phát hiện <strong>phù tủy xương</strong> trên chuỗi xung <strong>STIR</strong>, là dấu hiệu của viêm đang hoạt động.</li>
+                                    </ul>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 align-top">Tiêu Chuẩn Chẩn Đoán</td>
+                                <td class="p-4 align-top">
+                                    <strong class="block">Tiêu chuẩn New York sửa đổi (1984):</strong>
+                                    <ul class="list-disc pl-5 space-y-2 mt-2">
+                                        <li><strong>Yêu cầu có bằng chứng trên X-quang</strong>.</li>
+                                        <li><strong>Chẩn đoán xác định khi:</strong> Viêm khớp cùng chậu trên X-quang <strong>VÀ</strong> ≥ 1 tiêu chuẩn lâm sàng.</li>
+                                        <li><strong>Nhược điểm:</strong> Chẩn đoán muộn.</li>
+                                    </ul>
+                                    <strong class="block mt-4">Tiêu chuẩn ASAS (2009) cho Viêm khớp cột sống thể trục:</strong>
+                                    <ul class="list-disc pl-5 space-y-2 mt-2">
+                                        <li><strong>Áp dụng cho:</strong> Bệnh nhân đau lưng ≥ 3 tháng, tuổi khởi phát < 45.</li>
+                                        <li><strong>Cho phép chẩn đoán sớm</strong> (giai đoạn chưa có thay đổi X-quang).</li>
+                                        <li>Chẩn đoán dựa trên <strong>nhánh hình ảnh (MRI/X-quang)</strong> hoặc <strong>nhánh lâm sàng (HLA-B27)</strong>.</li>
+                                    </ul>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+             <!-- Section 4: Assessment & Treatment -->
+            <section id="treatment" class="mt-12">
+                <h2 class="text-3xl font-bold text-teal-700 border-b-2 border-teal-200 pb-3 mb-6">IV. Đánh Giá & Điều Trị</h2>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-base rounded-lg overflow-hidden">
+                        <thead class="text-white">
+                            <tr>
+                                <th class="p-4 text-left">Hạng Mục</th>
+                                <th class="p-4 text-left">Chi Tiết</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-200">
+                             <tr>
+                                <td class="p-4 align-top">Đánh Giá Hoạt Động Bệnh</td>
+                                <td class="p-4 align-top">
+                                    <ul class="list-disc pl-5 space-y-2">
+                                        <li><strong>BASDAI:</strong> Dựa trên câu trả lời của bệnh nhân. <strong>BASDAI ≥ 4:</strong> Bệnh hoạt động.</li>
+                                        <li><strong>ASDAS-CRP/ESR:</strong> Kết hợp chủ quan và khách quan, đánh giá chính xác hơn.
+                                            <ul class="list-circle pl-5 mt-1">
+                                                <li>≥ 2.1: Hoạt động cao.</li>
+                                                <li>≥ 3.5: Hoạt động rất cao.</li>
+                                            </ul>
+                                        </li>
+                                    </ul>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 align-top">Nguyên Tắc Điều Trị</td>
+                                <td class="p-4 align-top">
+                                    <ul class="list-disc pl-5 space-y-2">
+                                        <li>Điều trị lâu dài, đa mô thức.</li>
+                                        <li>Mục tiêu: Giảm đau-viêm, duy trì chức năng, ngăn ngừa biến dạng.</li>
+                                        <li><strong class="highlight">Vật lý trị liệu và tập luyện là nền tảng</strong>.</li>
+                                    </ul>
+                                </td>
+                            </tr>
+                             <tr>
+                                <td class="p-4 align-top">Điều Trị Không Dùng Thuốc</td>
+                                <td class="p-4 align-top">
+                                    <ul class="list-disc pl-5 space-y-2">
+                                        <li><strong>Giáo dục bệnh nhân:</strong> Duy trì tư thế đúng (nằm giường cứng, tránh gối cao).</li>
+                                        <li><strong>Vật lý trị liệu/Tập luyện:</strong> Bắt buộc và hàng ngày. Các bài tập kéo giãn, duy trì tầm vận động.</li>
+                                        <li><strong>Môn thể thao tốt nhất:</strong> Bơi lội.</li>
+                                    </ul>
+                                </td>
+                            </tr>
+                             <tr>
+                                <td class="p-4 align-top">Điều Trị Dùng Thuốc</td>
+                                <td class="p-4 align-top">
+                                    <ol class="list-decimal pl-5 space-y-4">
+                                        <li><strong>NSAIDs:</strong>
+                                            <ul class="list-disc pl-5 mt-1">
+                                                <li><strong>Lựa chọn đầu tay</strong>. Khuyến cáo <strong>dùng liên tục</strong> khi bệnh hoạt động.</li>
+                                            </ul>
+                                        </li>
+                                        <li><strong>DMARDs cổ điển:</strong>
+                                            <ul class="list-disc pl-5 mt-1">
+                                                <li><strong>Sulfasalazine:</strong> Chỉ hiệu quả cho <strong>viêm khớp ngoại vi</strong>.</li>
+                                                <li>Methotrexate: Vai trò hạn chế, không hiệu quả cho thể trục.</li>
+                                            </ul>
+                                        </li>
+                                        <li><strong>Thuốc sinh học (Biologic DMARDs):</strong>
+                                            <ul class="list-disc pl-5 mt-1">
+                                                <li><strong>Chỉ định:</strong> Bệnh hoạt động cao không đáp ứng với ≥ 2 loại NSAIDs.</li>
+                                                <li><strong>Kháng TNF-α:</strong> Rất hiệu quả. <strong>Thận trọng:</strong> Suy tim, bệnh thoái hóa myelin, lao.</li>
+                                                <li><strong>Kháng IL-17A:</strong> Rất hiệu quả. <strong>Thận trọng:</strong> Bệnh viêm ruột (IBD), nhiễm nấm Candida.</li>
+                                            </ul>
+                                        </li>
+                                        <li><strong>Glucocorticoid:</strong>
+                                             <ul class="list-disc pl-5 mt-1">
+                                                <li><strong>Tại chỗ (tiêm):</strong> Rất hiệu quả.</li>
+                                                <li><strong>Toàn thân (uống/truyền):</strong> Hạn chế sử dụng.</li>
+                                             </ul>
+                                        </li>
+                                    </ol>
+                                    <div class="pro-tip">
+                                        <p><strong>USMLE Tip:</strong> Luôn sàng lọc Lao, Viêm gan B/C trước khi bắt đầu liệu pháp sinh học. Thuốc kháng IL-17 (Secukinumab) là lựa chọn thay thế quan trọng khi có chống chỉ định với kháng TNF-α (ví dụ: suy tim, MS).</p>
+                                    </div>
+                                </td>
+                            </tr>
+                             <tr>
+                                <td class="p-4 align-top">Điều Trị Ngoại Khoa</td>
+                                <td class="p-4 align-top">
+                                    <ul class="list-disc pl-5 space-y-2">
+                                        <li><strong>Chỉ định:</strong> Giai đoạn cuối, khớp bị phá hủy nặng.</li>
+                                        <li><strong>Phẫu thuật thường gặp nhất:</strong> Thay toàn bộ khớp háng (Total Hip Arthroplasty).</li>
+                                    </ul>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="text-center mt-12 py-4">
+            <p class="text-sm text-slate-500">Dữ liệu được biên soạn và tổng hợp bởi TEAMDRCAT dựa trên kiến thức chuẩn Y Hà Nội và các hướng dẫn Y Khoa cập nhật</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
+
